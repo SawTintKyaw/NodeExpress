@@ -68,7 +68,7 @@ redisClient.connect().catch(console.error);
 app.use(express.json());
 
 app.get("/api/v1", (req,res) => {
-    res.send("<h2>HI There !!!!!</h2>")
+    res.send("<h2>HI There, it's OK !!!</h2>")
     console.log("yeah it run")
 
 })
